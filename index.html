@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>فوربد أبو حماد</title>
+  <style>
+    :root {
+      --bg: #0d1016;
+      --card: #151922;
+      --btn-bg: #1e2430;
+      --btn-hover: #283040;
+      --accent: #f59e0b;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --border: #262e3d;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+      display: flex;
+      justify-content: center;
+      padding: 24px 16px 40px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 440px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 28px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+    }
+
+    .header {
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo-box {
+      width: 128px;
+      height: 128px;
+      border-radius: 26px;
+      background: #0f131a;
+      border: 2px solid var(--accent);
+      padding: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .logo-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    .header h1 {
+      font-size: 1.28rem;
+      font-weight: 700;
+    }
+
+    .welcome {
+      font-size: 0.96rem;
+      font-weight: 600;
+      color: var(--accent);
+      background: rgba(245, 158, 11, 0.1);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      border-radius: 12px;
+      padding: 10px 14px;
+      width: 100%;
+      text-align: center;
+    }
+
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .link-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: var(--btn-bg);
+      color: var(--text);
+      text-decoration: none;
+      padding: 14px 18px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      font-weight: 600;
+      font-size: 0.98rem;
+      transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .link-btn:hover {
+      background: var(--btn-hover);
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    .link-btn span.arrow {
+      color: var(--accent);
+      font-size: 1.1rem;
+    }
+
+    .media-card {
+      margin-top: 2px;
+      background: #10141c;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .media-title {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .media-title::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+      display: inline-block;
+    }
+
+    video {
+      width: 100%;
+      border-radius: 12px;
+      background: #000;
+      display: block;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+
+    .gallery img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: #0b0e14;
+      display: block;
+    }
+
+    .gallery img.span-two {
+      grid-column: 1 / -1;
+      aspect-ratio: 16 / 9;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div class="logo-box">
+        <img src="logo.png" alt="لوجو فوربد أبو حماد" />
+      </div>
+      <h1>فوربد أبو حماد</h1>
+    </header>
+
+    <div class="welcome">مرحبا بكم في فوربد ابو حماد</div>
+
+    <nav class="links">
+      <a class="link-btn" href="https://www.facebook.com/share/1AT7eD7Z9R/?mibextid=wwXIfr" target="_blank" rel="noopener">
+        <span>Facebook</span>
+        <span class="arrow">←</span>
+      </a>
+      <a class="link-btn" href="https://wa.me/201204265971?s=t" target="_blank" rel="noopener">
+        <span>WhatsApp</span>
+        <span class="arrow">←</span>
+      </a>
+      <a class="link-btn" href="https://www.instagram.com/forbed.abuhammad?hvrq=MWlxZ3Z1NWJ6NnFobQ%3D%3D&utm_source=qr" target="_blank" rel="noopener">
+        <span>Instagram</span>
+        <span class="arrow">←</span>
+      </a>
+      <a class="link-btn" href="https://maps.app.goo.gl/9vUmHsji56TDP8Vk9?g_st=ipc" target="_blank" rel="noopener">
+        <span>Maps</span>
+        <span class="arrow">←</span>
+      </a>
+    </nav>
+
+    <section class="media-card">
+      <div class="media-title">فيديو اعلاني</div>
+      <video controls playsinline preload="metadata">
+        <source src="promo.mp4" type="video/mp4" />
+        <a href="promo.mp4" style="color: #f59e0b;">افتح الفيديو مباشرة</a>
+      </video>
+    </section>
+
+    <section class="media-card">
+      <div class="media-title">صور المحل</div>
+      <div class="gallery">
+        <img src="shop1.jpeg" alt="صورة فوربد أبو حماد 1" />
+        <img src="shop2.jpeg" alt="صورة فوربد أبو حماد 2" />
+        <img src="shop3.jpeg" alt="صورة فوربد أبو حماد 3" />
+        <img src="shop4.jpeg" alt="صورة فوربد أبو حماد 4" />
+        <img src="shop5.jpeg" alt="صورة فوربد أبو حماد 5" />
+        <img src="shop6.jpeg" alt="صورة فوربد أبو حماد 6" />
+        <img class="span-two" src="shop7.jpeg" alt="صورة فوربد أبو حماد 7" />
+      </div>
+    </section>
+  </main>
+</body>
+</html>
